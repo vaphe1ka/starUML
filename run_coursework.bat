@@ -23,7 +23,7 @@ cd /d "%ROOT%"
 if errorlevel 1 goto :fail_root
 
 echo [1/3] Pulling latest changes...
-git force-pull
+git pull --ff-only
 if errorlevel 1 goto :fail_git
 
 echo.
